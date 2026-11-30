@@ -27,17 +27,13 @@ void	*ft_calloc(size_t nmemb, size_t size)
 	str = malloc(sizeof(size_t) * (size * nmemb));
 	if (str == NULL)
 		return (NULL);
-	while (str[i])
-	{
-		ft_bzero(str, (size * nmemb));
-	}
+	ft_bzero(str, (size * nmemb));
 	return (str);
 }
-/* 
-int	main(void)
-{
-	__builtin_printf("%s\n", (char *)calloc(10, 10));
-	__builtin_printf("%s\n", (char *)ft_calloc(10, 10));
-	return (0);
-}
-*/
+
+// int	main(void)
+// {
+// 	__builtin_printf("%s\n", (char *)calloc(10, 10));
+// 	__builtin_printf("%s\n", (char *)ft_calloc(10, 10));
+// 	return (0);
+// }

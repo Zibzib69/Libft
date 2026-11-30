@@ -49,7 +49,7 @@ char	*ft_itoa(int n)
 	}
 	while (i != 0)
 	{
-		if (str[i - 1] == '-')
+		if (n < 0 && i == 1 && str[0] == '-')
 			break ;
 		str[i - 1] = nb % 10 + 48;
 		nb = nb / 10;
