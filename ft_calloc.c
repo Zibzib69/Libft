@@ -11,6 +11,7 @@
 /* ************************************************************************** */
 
 #include "libft.h"
+#include <stddef.h>
 #include <stdint.h>
 #include <stdlib.h>
 
@@ -24,7 +25,7 @@ void	*ft_calloc(size_t nmemb, size_t size)
 		return (malloc(0));
 	if (nmemb >= SIZE_MAX / size)
 		return (NULL);
-	str = malloc(sizeof(size_t) * (size * nmemb));
+	str = malloc(sizeof(char) * (size * nmemb));
 	if (str == NULL)
 		return (NULL);
 	ft_bzero(str, (size * nmemb));
